@@ -6,6 +6,7 @@ import { Lock, Globe, Bookmark, ArrowRight, Sparkles } from "lucide-react";
 
 export default function Home() {
 
+  // This is preview bookmarks for dashboard
   const previewBookmarks = [
     { title: "Next.js Architecture Secrets", type: "public", url: "nextjs.org", color: "bg-blue-500/10 text-emerald-400 border-emerald-500/20" },
     { title: "My Secret Side-Project Idea", type: "private", url: "localhost:3000", color: "bg-rose-500/10 text-rose-400 border-rose-500/20" },
